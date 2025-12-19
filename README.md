@@ -14,3 +14,5 @@
 *需要自行准备python运行环境。
 
 *免责申明：本项目不参杂任何私货，且只会在git hub本项目页面下发布，通过其他渠道或分支下载导致的损失与本项目无关。
+
+下载连接：https://github.com/SarinV/Edge-NO-CN/releases/download/Edge_NO_CN_v1.0.0/AutoFixEdge.py
